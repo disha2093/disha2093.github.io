@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#eee4d1"/>
+  <path d="M0 488h1200v142H0z" fill="#702235"/>
+  <path d="M76 69h44v44H76z" fill="#702235"/>
+  <text x="98" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#eee4d1">D</text>
+  <text x="150" y="101" font-family="Arial, sans-serif" font-size="22" letter-spacing="3" font-weight="700" fill="#211d1b">DISHA DHINGRA</text>
+  <text x="72" y="284" font-family="Arial Narrow, Arial, sans-serif" font-size="116" font-weight="900" letter-spacing="-5" fill="#702235">DATA TO</text>
+  <text x="72" y="410" font-family="Arial Narrow, Arial, sans-serif" font-size="116" font-weight="900" letter-spacing="-5" fill="#211d1b">DIRECTION.</text>
+  <text x="78" y="555" font-family="Arial, sans-serif" font-size="25" letter-spacing="4" font-weight="700" fill="#eee4d1">DATA ANALYST · BUSINESS INTELLIGENCE</text>
+</svg>
