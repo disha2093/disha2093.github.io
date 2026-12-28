@@ -19,10 +19,10 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
             />
           ) : (
             <div className="project-cover-placeholder" aria-label="No dashboard screenshot is documented in the repository" role="img">
-              <span className="placeholder-number">06</span>
-              <span className="placeholder-title">Supply<br />Chain</span>
+              <span className="placeholder-number">{String(index + 1).padStart(2, "0")}</span>
+              <span className="placeholder-title">{project.title}</span>
               <span className="placeholder-rule" />
-              <span className="placeholder-caption">POWER BI · OPERATIONS</span>
+              <span className="placeholder-caption">{project.category}</span>
             </div>
           )}
           <span className="project-index">{String(index + 1).padStart(2, "0")}</span>
@@ -45,3 +45,4 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
     </article>
   );
 }
+

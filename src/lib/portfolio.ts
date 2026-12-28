@@ -234,6 +234,166 @@ export const projects: Project[] = [
     documentationNote:
       "The README still has a placeholder for dashboard screenshots and does not document specific KPIs, findings, or recommendations.",
   },
+  {
+    slug: "car-price-eda",
+    title: "Car Price EDA",
+    category: "Python · Pricing & EDA",
+    summary:
+      "Explore how fuel type, body style, drivetrain, horsepower, and engine size relate to vehicle prices.",
+    problem:
+      "Make price differences across vehicle types and technical attributes easier to compare.",
+    dataset:
+      "The repository includes CarPrice_Assignment.csv and a data dictionary. Its README does not report the dataset row count.",
+    tools: ["Python", "Pandas", "NumPy", "Seaborn", "Matplotlib"],
+    cleaning:
+      "The notebook checks for missing values and inspects the dataset; the README does not document a full set of cleaning rules.",
+    approach: [
+      "Compare price distributions by fuel type, body style, and drive wheel.",
+      "Explore horsepower and engine size alongside price.",
+      "Create Budget, Premium, and Luxury price bands and review feature correlations.",
+    ],
+    metrics: [],
+    findings: [],
+    repository:
+      "https://github.com/disha2093/Car-Sales-Price-Market-Analysis-Python-Pandas-NumPy-Seaborn",
+    repositoryName: "Car-Sales-Price-Market-Analysis-Python-Pandas-NumPy-Seaborn",
+    documentationNote:
+      "The README describes exploratory analysis and visualizations, not a trained car-price prediction model.",
+  },
+  {
+    slug: "imdb-movie-eda",
+    title: "IMDb Movie Data Analysis",
+    category: "Python · Movie EDA",
+    summary:
+      "Explore movie ratings, revenue, votes, genres, directors, runtimes, and yearly releases from 2006–2016.",
+    problem:
+      "Summarize movie and audience patterns while checking the dataset for missing values and inconsistent fields.",
+    dataset:
+      "The repository includes IMDB-Movie-Data.csv; the README does not document its original source or row count.",
+    tools: ["Python", "Pandas", "NumPy", "Matplotlib"],
+    cleaning:
+      "The README says missing Revenue and Metascore values are filled with their respective medians.",
+    approach: [
+      "Inspect the dataset and review missing values before analysis.",
+      "Compare ratings, revenue, votes, genres, directors, and runtime.",
+      "Explore release counts and average ratings by year, then combine results in a dashboard-style summary.",
+    ],
+    metrics: [],
+    findings: [],
+    repository: "https://github.com/disha2093/IMDb-Movie-Data-Analysis-2006-2016-",
+    repositoryName: "IMDb-Movie-Data-Analysis-2006-2016-",
+    documentationNote:
+      "The README flags several notebook cells for refinement, including a year-filter mismatch; check the notebook before relying on affected results.",
+  },
+  {
+    slug: "hr-employee-insights",
+    title: "HR Employee Insights",
+    category: "Python · HR Analytics",
+    summary:
+      "Review workforce composition, compensation, department performance, attrition, and attendance patterns.",
+    problem:
+      "Explore workforce measures across employee, department, manager, and state groupings.",
+    dataset:
+      "The notebook uses HRDataset_v14.csv with employee-level fields such as department, salary, performance, absences, and employment status.",
+    tools: ["Python", "Pandas", "Jupyter"],
+    cleaning:
+      "The README documents missing-value and dataset-structure checks but does not describe a complete cleaning protocol.",
+    approach: [
+      "Compare salary and performance summaries across departments and states.",
+      "Explore attrition, attendance, gender, and workforce distribution.",
+      "Produce a dashboard-style summary from the notebook analyses.",
+    ],
+    metrics: [],
+    findings: [],
+    repository: "https://github.com/disha2093/HR-Dataset-Analysis-Employee-Insights",
+    repositoryName: "HR-Dataset-Analysis-Employee-Insights",
+    documentationNote:
+      "This is an exploratory portfolio exercise on employee-level data, not a basis for employment or promotion decisions.",
+  },
+  {
+    slug: "hospital-operations-analysis",
+    title: "Hospital Operations Analysis",
+    category: "Python · Healthcare Operations",
+    summary:
+      "Join patient, doctor, appointment, treatment, and billing records to inspect data quality and operational patterns.",
+    problem:
+      "Bring related hospital tables together and make appointment, department, treatment, and billing patterns easier to explore.",
+    dataset:
+      "The repository contains five CSV files for patients, doctors, appointments, treatments, and billing. Provenance and row counts are not documented.",
+    tools: ["Python", "Pandas", "NumPy", "Matplotlib"],
+    cleaning:
+      "The README lists column standardization, date and time conversion, missing and duplicate checks, and validation of appointment, payment, cost, and email fields.",
+    approach: [
+      "Join the related datasets into a consolidated analysis table.",
+      "Review patients, doctors, appointments, departments, treatments, and billing.",
+      "Explore monthly trends and statistical relationships with visual summaries.",
+    ],
+    metrics: [],
+    findings: [],
+    repository: "https://github.com/disha2093/Hospital-Data-Analysis-",
+    repositoryName: "Hospital-Data-Analysis-",
+    documentationNote:
+      "The repository README does not state dataset provenance or publish numeric findings; treat the work as exploratory analysis.",
+  },
+  {
+    slug: "customer-shopping-churn",
+    title: "Customer Shopping & Churn EDA",
+    category: "Python · EDA & Churn",
+    summary:
+      "Profile shopping behavior, test hypotheses, and examine links between delivery, ratings, and churn.",
+    problem:
+      "Analyze customer behavior while checking raw records for missing, duplicate, invalid, and outlier values.",
+    dataset:
+      "The repository contains raw and cleaned customer behavior CSV files; the README does not identify the original source or row count.",
+    tools: ["Python", "Pandas", "Statistical testing", "Matplotlib"],
+    cleaning:
+      "The README documents checks for missing values, duplicates, invalid values, outliers, and inconsistent calculations.",
+    approach: [
+      "Compare spending patterns across membership groups.",
+      "Test questions about delivery time and customer ratings.",
+      "Review how customer ratings relate to churn and export summary tables and charts.",
+    ],
+    metrics: [],
+    findings: [
+      "The README reports the highest average spend among Gold members.",
+      "It describes an association between longer delivery time and lower ratings.",
+      "It reports that lower ratings are strongly linked with churn in the analyzed data.",
+    ],
+    repository: "https://github.com/disha2093/CodeAlpha-Internship-task-2",
+    repositoryName: "CodeAlpha-Internship-task-2",
+    documentationNote:
+      "The reported relationships are associations from the project analysis and do not establish causation.",
+  },
+  {
+    slug: "food-delivery-python-dashboard",
+    title: "Food Delivery Sales & Customer Experience",
+    category: "Python · Sales Visualization",
+    summary:
+      "Build a dashboard to surface monthly sales, city performance, category profit, and delivery-time patterns.",
+    problem:
+      "Turn order-level data into a visual story about sales, profit, delivery, and customer ratings.",
+    dataset:
+      "The repository includes food_delivery_sales.csv; its README does not document the dataset source or row count.",
+    tools: ["Python", "Pandas", "Matplotlib", "Jupyter"],
+    approach: [
+      "Summarize sales performance by month, city, and category.",
+      "Compare profit patterns and delivery time with customer ratings.",
+      "Export a one-page dashboard and supporting charts.",
+    ],
+    metrics: [],
+    findings: [
+      "The README identifies October 2025 as the strongest sales month.",
+      "It lists Delhi as the highest-sales city and North Indian as the highest-profit category.",
+      "It describes a negative relationship between delivery time and customer ratings.",
+    ],
+    repository: "https://github.com/disha2093/CodeAlpha-Internship-task-3",
+    repositoryName: "CodeAlpha-Internship-task-3",
+    screenshot:
+      "https://raw.githubusercontent.com/disha2093/CodeAlpha-Internship-task-3/main/Food_Delivery_Dashboard.png",
+    screenshotAlt: "Python food delivery sales and customer experience dashboard",
+    documentationNote:
+      "The findings are reported in the project README and have not been recalculated from its CSV.",
+  },
 ];
 
 export const skillGroups = [
@@ -283,11 +443,20 @@ export const experience = [
   },
 ];
 
-export const education = {
-  qualification: "Bachelor of Commerce (B.Com)",
-  institution: "Delhi University",
-  period: "2021–2024",
-};
+export const education = [
+  {
+    qualification: "Master of Business Administration (MBA)",
+    institution: "Amity University",
+    period: "Pursuing",
+    mark: "MBA",
+  },
+  {
+    qualification: "Bachelor of Commerce (B.Com)",
+    institution: "Delhi University",
+    period: "2021–2024",
+    mark: "B.Com",
+  },
+];
 
 export const certifications = [
   { title: "Advanced Excel for Data Analysis and MIS Reporting", issuer: "GTEC", year: "2026" },
@@ -295,3 +464,4 @@ export const certifications = [
   { title: "Microsoft Power BI Data Analyst", issuer: "Microsoft Learn", year: "2026" },
   { title: "Data Analytics Job Simulation", issuer: "Deloitte (Forage)", year: "" },
 ];
+

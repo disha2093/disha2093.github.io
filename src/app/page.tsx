@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowDownRight, ArrowUpRight, BarChart3, BriefcaseBusiness, Mail, Sparkles } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
+import { BuildIntro } from "@/components/build-intro";
 import { GitHubShowcase } from "@/components/github-showcase";
 import { ProjectCard } from "@/components/project-card";
 import { SectionHeading } from "@/components/section-heading";
@@ -15,20 +16,21 @@ const resumeReady = Boolean(
 export default function Home() {
   return (
     <>
+      <BuildIntro />
       <a className="skip-link" href="#main">Skip to content</a>
       <SiteHeader />
       <main id="main">
         <section className="hero section-shell" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <p className="eyebrow"><span className="eyebrow-dot" /> DATA ANALYST · BUSINESS INTELLIGENCE</p>
-            <h1 id="hero-title">
+            <p className="eyebrow hero-build-text hero-build-eyebrow"><span className="eyebrow-dot" /> DATA ANALYST · BUSINESS INTELLIGENCE</p>
+            <h1 className="hero-build-text hero-build-title" id="hero-title">
               <span className="hero-word hero-word-accent">Data</span>
               <span className="hero-line"><span>to</span> <span className="hero-word">direction.</span></span>
             </h1>
-            <p className="hero-intro">
+            <p className="hero-intro hero-build-text hero-build-intro">
               I’m <strong>Disha Dhingra</strong> — an MIS and reporting professional building a career in analytics. I turn business data into clear, practical stories.
             </p>
-            <div className="hero-actions">
+            <div className="hero-actions hero-build-text hero-build-actions">
               <a className="button button-primary" href="#work">Explore my work <ArrowDownRight aria-hidden="true" size={16} /></a>
               {resumeReady ? (
                 <>
@@ -39,26 +41,26 @@ export default function Home() {
                 <a className="button button-outline" href={"mailto:" + profile.email}>Request resume <Mail aria-hidden="true" size={15} /></a>
               )}
             </div>
-            <div className="hero-socials" aria-label="Professional profiles">
+            <div className="hero-socials hero-build-text hero-build-socials" aria-label="Professional profiles">
               <a href={profile.linkedin} rel="noreferrer" target="_blank"><span className="social-monogram" aria-hidden="true">in</span> LinkedIn <ArrowUpRight aria-hidden="true" size={12} /></a>
               <a href={profile.github} rel="noreferrer" target="_blank"><span className="social-monogram" aria-hidden="true">gh</span> GitHub <ArrowUpRight aria-hidden="true" size={12} /></a>
               <a href={"mailto:" + profile.email}><Mail aria-hidden="true" size={15} /> Email <ArrowUpRight aria-hidden="true" size={12} /></a>
             </div>
           </div>
           <div className="hero-art" aria-label="Portrait area">
-            <div className="hero-art-topline"><span>PROFILE / 01</span><span>GHZ · INDIA</span></div>
-            <div className="portrait-placeholder">
+            <div className="hero-art-topline hero-build-text hero-build-art-top"><span>PROFILE / 01</span><span>GHZ · INDIA</span></div>
+            <div className="portrait-placeholder hero-build-text hero-build-portrait">
               <span className="portrait-ring portrait-ring-one" />
               <span className="portrait-ring portrait-ring-two" />
               <span className="portrait-monogram">DD</span>
               <span className="portrait-caption">Disha<br />Dhingra</span>
               <span className="portrait-stamp">DATA<br />STORIES</span>
             </div>
-            <div className="hero-art-bottom">
+            <div className="hero-art-bottom hero-build-text hero-build-art-bottom">
               <span>Reporting to insight</span>
               <span className="hero-art-arrow"><ArrowDownRight aria-hidden="true" size={20} /></span>
             </div>
-            <p className="photo-note">Portrait slot · ready for your photo</p>
+            <p className="photo-note hero-build-text hero-build-note">Portrait slot · ready for your photo</p>
           </div>
           <a className="hero-scroll" href="#about"><span>SCROLL TO EXPLORE</span><ArrowDown aria-hidden="true" size={14} /></a>
         </section>
@@ -86,9 +88,9 @@ export default function Home() {
               index="02"
               eyebrow="SELECTED WORK"
               title="Numbers with a point of view."
-              intro="Six analytics projects, linked to their source repositories. Project figures and findings follow the documentation in each repository."
+              intro="Twelve analytics projects across Power BI and Python, linked to their source repositories. Figures and findings follow each project’s documentation."
             />
-            <span className="section-band-mark">WORK<br />/ 06</span>
+            <span className="section-band-mark">WORK<br />/ 12</span>
           </div>
           <div className="project-grid">
             {projects.map((project, index) => <ProjectCard index={index} key={project.slug} project={project} />)}
@@ -141,11 +143,13 @@ export default function Home() {
         <section className="learning-section section-shell" id="education">
           <div className="learning-column">
             <SectionHeading index="05" eyebrow="EDUCATION" title="The foundation." />
-            <article className="education-card">
-              <span className="education-icon">B.Com</span>
-              <div><h3>{education.qualification}</h3><p>{education.institution}</p></div>
-              <span className="education-period">{education.period}</span>
-            </article>
+            {education.map((item) => (
+              <article className="education-card" key={item.qualification}>
+                <span className="education-icon">{item.mark}</span>
+                <div><h3>{item.qualification}</h3><p>{item.institution}</p></div>
+                <span className="education-period">{item.period}</span>
+              </article>
+            ))}
           </div>
           <div className="learning-column" id="certifications">
             <SectionHeading index="06" eyebrow="CERTIFICATIONS" title="Continued learning." />
@@ -203,3 +207,4 @@ export default function Home() {
     </>
   );
 }
+
